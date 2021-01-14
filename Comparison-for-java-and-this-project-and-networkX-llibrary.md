@@ -1,6 +1,12 @@
 In this page we will show you the running time comparisons between Python, Java and Networkx. 
+
+
+
 **Processor:intel core i5**
+
 **Ram:8gb**
+
+
 
 **running times on graph no.1 In the comparison table "G_10_80_1.json"**
 ![](https://github.com/Eliorg93/Ex3/blob/master/wiki_images/1.png)

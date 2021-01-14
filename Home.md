@@ -12,7 +12,7 @@ the main classes in the first part is DiGraph that implements the interface Grap
 
 The second main class called GraphAlgo that implements the interface GraphAlgoInterface. We also explain all about it in the next pages about is function in it and the algorithms with in it.
 
-The graph can draw with the help of the MATPLOTLIP library and can also give position to vertices that do not have a position in an orderly manner so that at the end it will print a graph with the number of vertices and sides it is asked to contain****
+The graph can draw with the help of the MATPLOTLIB library and can also give position to vertices that do not have a position in an orderly manner so that at the end it will print a graph with the number of vertices and sides it is asked to contain****
 
 In practice the project will deal with each graph which contains vertices and sides to a weighted and directed graph. Here are examples of graphs that are built through our departments in a random way of vertex placement and also in an orderly fashion
 

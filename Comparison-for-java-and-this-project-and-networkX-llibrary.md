@@ -13,25 +13,25 @@ In this page we will show you the running time comparisons between Python, Java 
 
 
 
-**running times on graph no.2 In the comparison table "G_10_80_1.json"**
+**running times on graph no.2 In the comparison table "G_100_800_1.json"** 
 ![](https://github.com/Eliorg93/Ex3/blob/master/wiki_images/2.png)
 
 
 
-**running times on graph no.3 In the comparison table "G_10_80_1.json"**
+**running times on graph no.3 In the comparison table "G_1000_8000_1.json"**
 ![](https://github.com/Eliorg93/Ex3/blob/master/wiki_images/3.png)
-**running times on graph no.4 In the comparison table "G_10_80_1.json"**
+**running times on graph no.4 In the comparison table G_10000_80000_1.json"**
 ![](https://github.com/Eliorg93/Ex3/blob/master/wiki_images/4.png)
 
 
 **running times on graph no.5 In the comparison table 
-"G_10_80_1.json"**
+G_20000_160000_1.json"**
 ![](https://github.com/Eliorg93/Ex3/blob/master/wiki_images/5.png)
 
 
 
 
-**running times on graph no.6 In the comparison table "G_10_80_1.json"**
+**running times on graph no.6 In the comparison table "G_30000_240000_1.json"**
 ![](https://github.com/Eliorg93/Ex3/blob/master/wiki_images/6.png)
 
 
